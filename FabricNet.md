@@ -28,9 +28,7 @@ league、org、orderer、peer、channel及chaincode中后台创建所需的字�
 <br>
 
 ------
-
 ## 配置联盟
-
 ------
 
 顶部导航中选择组件，如下图：<br><br>
@@ -69,7 +67,6 @@ TLS请根据自身搭建的Fabric网络实际情况来选择是否启用。<br><
 
 ------
 ## 配置节点服务
-
 ------
 
 与配置联盟类似，进入节点服务列表界面并单击录入开始配置节点服务，结果如下图所示：<br><br>
@@ -79,8 +76,7 @@ TLS请根据自身搭建的Fabric网络实际情况来选择是否启用。<br><
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/peers.png "配置")<br><br>
 
 ------
-## 配置通道服务
-
+## 配置通道
 ------
 
 与配置联盟类似，进入通道列表界面并单击录入开始配置节点服务，结果如下图所示：<br><br>
@@ -90,8 +86,7 @@ TLS请根据自身搭建的Fabric网络实际情况来选择是否启用。<br><
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/channels.png "配置")<br><br>
 
 ------
-## 配置链码服务
-
+## 配置链码
 ------
 
 与配置联盟类似，进入通道列表界面并单击录入开始配置节点服务，结果如下图所示：<br><br>
