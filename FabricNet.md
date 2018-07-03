@@ -26,4 +26,5 @@ league、org、orderer、peer、channel及chaincode中后台创建所需的字�
 | CHAINCODE_INVOKE_WAIT_TIME   | 事务等待时间以秒为单位           | 默认120                                                                                                                                                                                            |
 
 <br>
+
 继续阅读[配置联盟](https://github.com/aberic/fabric-net-server/wiki/LeagueConfig)文档。
