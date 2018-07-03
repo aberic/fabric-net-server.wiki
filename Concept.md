@@ -3,7 +3,7 @@
 ------
 
 在使用F.N.S之前，需要对HyperLedger/Fabric与开发人员达成理解上的共识，参考如下图所示（无视小图标）：<br>
-![FabricNet](https://raw.githubusercontent.com/aberic/fabric-sdk-container/master/img/FabricNet.png "Fabric 网络")<br>
+![FabricNet](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/FabricNet.png "Fabric 网络")<br>
 
 #### 联盟
 联盟在本项目中不是一个新概念，更不是杜撰出来的概念。HyperLedger Fabric最终部署成功后，就是一套完整的联盟链系统/平台。<br>
