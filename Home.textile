@@ -1,2 +1,0 @@
-欢迎查阅fabric-net-server wiki！
-本篇文档将详细讲述FNS相关内容，帮助开发人员快速安装部署FNS，并利用FNS与一个已存在的HyperLedger Fabric网络进行交互，包括但不限于安装链码、实例化链码、升级链码以及对链码发起交易和查询等功能。
