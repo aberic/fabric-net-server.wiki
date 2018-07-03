@@ -8,4 +8,4 @@
 单击提交后即可在组织列表中看到刚才新建的组织，如下图所示。且首页模块图中也会显示出对应的组织数量。<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/orderers.png "配置")<br><br>
 
-继续阅读[配置排序服务](https://github.com/aberic/fabric-net-server/wiki/OrdererConfig)文档。
+继续阅读[配置节点服务](https://github.com/aberic/fabric-net-server/wiki/PeerConfig)文档。
