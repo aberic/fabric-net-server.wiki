@@ -71,4 +71,4 @@ docker-compose -f docker-fabric-net-server.yaml up
 首次访问需要登录账号，如下图所示：<br><br>
 ![F.N.S Login](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/login.png "FNS登录")<br><br>
 登录在YAML中设定的账号密码即可顺利进入首页视图，如下：<br><br>
-![F.N.S Index](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/index.png "FNS首页")
+![F.N.S Index](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/index_empty.png "FNS首页")
