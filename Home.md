@@ -17,7 +17,7 @@ FNS将使用Docker来实现便捷的部署方式，其功能是根据对Fabric�
     *  [配置节点服务](https://github.com/aberic/fabric-net-server/wiki/PeerConfig)
     *  [配置通道](https://github.com/aberic/fabric-net-server/wiki/ChannelConfig)
     *  [配置链码](https://github.com/aberic/fabric-net-server/wiki/ChaincodeConfig)
-* F.N.S API接口
+* [F.N.S API接口](https://github.com/aberic/fabric-net-server/wiki/api)
     *  链码
     *  溯源
 * 高级使用
