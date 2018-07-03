@@ -1,14 +1,14 @@
-### 安装部署
+## 安装部署
 
 ------
 
-#### 系统要求
+### 系统要求
 FNS需要运行Linux环境中，请确保当前服务器内核版本在`3.10`及以上。<br>
 
-#### docker依赖
+### docker依赖
 安装`Docker`及`Docker-Compose`。环境部署可分别参考[公网](https://www.cnblogs.com/aberic/p/7531202.html)和[内网](https://www.cnblogs.com/aberic/p/7531276.html)两种情况。<br>
 
-#### 下载镜像
+### 下载镜像
 执行`docker pull aberic/fabric-edge:1.0-RC3`下载镜像。镜像版本号并非固定不变，请根据实际需求选择，理论上最新版是最为适合的，具体参考镜像版本[tag list](https://hub.docker.com/r/aberic/fabric-edge/tags/)。<br><br>
 镜像下载完成后需要对将镜像tag为latest，或者通过修改下面的配置文件来指定当前运行的版本号亦可。<br><br>
 参考命令：
@@ -17,7 +17,7 @@ docker tag [IMAGE ID] aberic/fabric-edge:latest
 ```
 <br>
 
-#### YAML配置
+### YAML配置
 编辑`docker-fabric-net-server.yaml`，基本样例如下：
 ```yaml
 version: '2'
@@ -56,11 +56,11 @@ services:
       - 8088:8080
 ```
 上述可配置内容不多，仅为案例，具体实际配置需要根据真实需求进行管理和维护。<br><br>
-##### 为什么有账号？
+#### 为什么有账号？
 FNS后台应对生产需要设置一定的访问权限，若仅仅是内网，或许这样的需求还能省略。但除了常规后台访问安全考虑外，针对对外服务提供的接口访问也应该走`appkey`的方式来进行管理，避免全白名单的服务器被恶意调用接口。<br><br>
 当然，`appkey`相关服务目前正在后续的开发计划中，首先一步即建立一个可支配的后台访问权限管理。
 <br>
-#### 启动F.N.S
+### 启动F.N.S
 使用docker-compose命令启动上述编排好的yaml文件，执行命令参考如下：
 ```jshelllanguage
 docker-compose -f docker-fabric-net-server.yaml up
