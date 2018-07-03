@@ -67,7 +67,7 @@ docker-compose -f docker-fabric-net-server.yaml up
 ```
 最终看到如下视图，即表示启动成功：<br><br>
 ![F.N.S Start](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/end.jpg "FNS启动成功")<br><br>
-启动成功后，可通过http://localhost:port/index域名格式进行访问即可。<br><br>
+启动成功后，可通过http://localhost:port/index 域名格式进行访问即可。<br><br>
 首次访问需要登录账号，如下图所示：<br><br>
 ![F.N.S Login](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/login.png "FNS登录")<br><br>
 登录在YAML中设定的账号密码即可顺利进入首页视图，如下：<br><br>
