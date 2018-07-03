@@ -26,17 +26,3 @@ league、org、orderer、peer、channel及chaincode中后台创建所需的字�
 | CHAINCODE_INVOKE_WAIT_TIME   | 事务等待时间以秒为单位           | 默认120                                                                                                                                                                                            |
 
 <br>
-
-**API参考**
-
-| Method | REST API             | Description                 |
-| :--:   | :--                  | :--                         |
-| POST   | /state/invoke        | 执行智能合约                  |
-| POST   | /state/query         | 查询智能合约                  |
-| POST   | /trace/hash          | 根据交易hash查询区块           |
-| POST   | /trace/number        | 根据交易区块高度查询区块        |
-| POST   | /trace/txid          | 根据交易ID查询区块             |
-| GET    | /trace/info/{id}     | 根据当前智能合约id查询当前链信息 |
-
-如果有SaaS/BaaS服务的紧急需求，可以自行参考[v0.1](https://github.com/abericyang/fabric-net-server/tree/0.1)中的方案来解决。
-<br>
