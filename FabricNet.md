@@ -27,4 +27,79 @@ league、org、orderer、peer、channel及chaincode中后台创建所需的字�
 
 <br>
 
-继续阅读[配置联盟](https://github.com/aberic/fabric-net-server/wiki/LeagueConfig)文档。
+------
+
+## 配置联盟
+
+------
+
+顶部导航中选择组件，如下图：<br><br>
+![choose league](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/enter_league.png "选择联盟")<br><br>
+单击联盟进入联盟列表界面<br><br>
+![league list](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/leagues.png "联盟列表")<br><br>
+单击右侧录入，进入联盟配置界面，并键入联盟名称，如：`league`，单击提交配置联盟，如下图所示：<br><br>
+![league config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_league.png "联盟配置")<br><br>
+最终在联盟列表及首页可以看到已经成功配置了一个联盟进入FNS后台，如下2图所示：<br><br>
+![league list](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/leagues2.png "联盟列表")<br><br>
+![index](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/index_league.png "首页")<br><br>
+
+------
+## 配置组织
+------
+
+与配置联盟类似，进入组织列表界面并单击录入开始配置组织，结果如下图所示：<br><br>
+![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_org.png "配置")<br><br>
+在联盟列表中选择一个该组织已经加入的联盟，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
+TLS请根据自身搭建的Fabric网络实际情况来选择是否启用。<br><br>
+组织加密配置是指创建Fabric网络时生成的一个名为crypto-config目录，其目录树状图如下：<br><br>
+![crypto-config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/crypto_config.png "配置")<br><br>
+将crypto-config目录压缩至crypto-config.zip压缩包内，随后将crypto-config.zip上传至组织加密配置中，如下图所示：<br><br>
+![crypto-config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/org_input_zip.png "配置")<br><br>
+单击提交后即可在组织列表中看到刚才新建的组织，且首页模块图中也会显示出对应的组织数量。<br><br>
+
+------
+## 配置排序服务
+------
+
+与配置联盟类似，进入排序服务列表界面并单击录入开始配置排序服务，结果如下图所示：<br><br>
+![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_orderer.png "配置")<br><br>
+在联盟列表中选择一个该排序服务已经加入的组织，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
+单击提交后即可在排序服务列表中看到刚才配置的排序服务，如下图所示。且首页模块图中也会显示出对应的排序服务数量。<br><br>
+![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/orderers.png "配置")<br><br>
+
+------
+## 配置节点服务
+
+------
+
+与配置联盟类似，进入节点服务列表界面并单击录入开始配置节点服务，结果如下图所示：<br><br>
+![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_peer.png "配置")<br><br>
+在联盟列表中选择一个该节点已经加入的组织，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
+单击提交后即可在节点列表中看到刚才配置的节点，如下图所示。且首页模块图中也会显示出对应的节点数量。<br><br>
+![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/peers.png "配置")<br><br>
+
+------
+## 配置通道服务
+
+------
+
+与配置联盟类似，进入通道列表界面并单击录入开始配置节点服务，结果如下图所示：<br><br>
+![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_channel.png "配置")<br><br>
+在联盟列表中选择一个该通道已经加入的节点，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
+单击提交后即可在通道列表中看到刚才配置的通道，如下图所示。且首页模块图中也会显示出对应的节点数量。<br><br>
+![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/channels.png "配置")<br><br>
+
+------
+## 配置链码服务
+
+------
+
+与配置联盟类似，进入通道列表界面并单击录入开始配置节点服务，结果如下图所示：<br><br>
+![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_chaincode.png "配置")<br><br>
+在通道列表中选择一个该链码已经加入的通道，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
+单击提交后即可在通道列表中看到刚才配置的链码，如下图所示。<br><br>
+![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/chaincodes.png "配置")<br><br>
+且首页模块图中也会显示出对应的链码数量，同时FNS会自动请求所有已添加链码的服务状态并显示出来，如下所示：<br><br>
+![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/index_full.png "配置")<br><br>
+
+继续阅读[F.N.S API接口](https://github.com/aberic/fabric-net-server/wiki/api)文档。
