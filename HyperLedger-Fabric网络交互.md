@@ -1,4 +1,4 @@
-## 对象新建字段部分释义
+## 对象字段部分释义
 league、org、orderer、peer、channel及chaincode中后台创建所需的字段有如下表中释义：
 <br>
 
