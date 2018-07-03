@@ -10,7 +10,7 @@ FNS将使用Docker来实现便捷的部署方式，其功能是根据对Fabric�
 
 * [基本概念](https://github.com/aberic/fabric-net-server/wiki/Concept)
 * [安装部署](https://github.com/aberic/fabric-net-server/wiki/Install)
-* HyperLedger Fabric网络交互
+* [HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)
     *  [配置联盟](https://github.com/aberic/fabric-net-server/wiki/LeagueConfig)
     *  配置组织
     *  配置排序服务
