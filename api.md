@@ -1,5 +1,4 @@
-##API参考
-
+## API参考
 
 | Method | REST API             | Description                 |
 | :--:   | :--                  | :--                         |
