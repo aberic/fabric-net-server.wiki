@@ -1,26 +1,26 @@
-### 基本概念
+## 基本概念
 
 ------
 
 在使用F.N.S之前，需要对HyperLedger/Fabric与开发人员达成理解上的共识，参考如下图所示（无视小图标）：<br>
 ![FabricNet](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/FabricNet.png "Fabric 网络")<br>
 
-#### 联盟
+### 联盟
 联盟在本项目中不是一个新概念，更不是杜撰出来的概念。HyperLedger Fabric最终部署成功后，就是一套完整的联盟链系统/平台。<br>
 一个Fabric网络即是一个League（联盟链）。
 
-#### 组织
+### 组织
 组织即成员，在每一个League中均会有多个成员加盟，每一个成员可能会是不同的身份，如公司、社团、机构等，但每一个成员都是一个Org（组织）。<br>
 一个League包含一个或多个Org。
 
-#### Peer节点
+### Peer节点
 在本项目中的Peer节点即Fabric网络中的Peer对等节点。<br>
 
-#### 排序服务
+### 排序服务
 在本项目中的排序服务即Fabric网络中的Orderer排序服务节点，它可以同时服务于多个Peer对等节点。<br>
 一个League含有不少于一个Orderer<br>
 
-#### 综述
+### 综述
 1、一个Fabric网络即是一个league（联盟链），一个league包含一个或多个org（组织）且含有不少于一个orderer（排序服务），一个org包含一个或多个peer（节点服务），一个peer可以加入一个或多个channel（通道），一个channel可以安装一个或多个chaincode（智能合约）。
 <br><br>
 2、根据1所述，仅有league对象集合查询不需要指定id。org集合查询需要指定联盟id，orderer及peer集合查询需要指定orgId，channel集合查询需要指定peerId，chaincode集合查询需要指定channelId。
