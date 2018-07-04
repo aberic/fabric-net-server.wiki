@@ -18,8 +18,8 @@ FNS将使用Docker来实现便捷的部署方式，其功能是根据对Fabric�
     *  [配置通道](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E9%85%8D%E7%BD%AE%E9%80%9A%E9%81%93)
     *  [配置链码](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E9%85%8D%E7%BD%AE%E9%93%BE%E7%A0%81)
 * [F.N.S API接口](https://github.com/aberic/fabric-net-server/wiki/api)
-    *  链码
-    *  溯源
+    *  [链码](https://github.com/aberic/fabric-net-server/wiki/state)
+    *  [溯源](https://github.com/aberic/fabric-net-server/wiki/trace)
 * 高级使用
     * 链码
         * 安装
