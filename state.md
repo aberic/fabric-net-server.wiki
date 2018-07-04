@@ -39,3 +39,5 @@
 	"txid": "88741ad952662e4b13361ea68196fb346dbd53dea8e27f4862f5eb8518975b09"
 }
 ```
+<br><br>
+继续阅读[溯源](https://github.com/aberic/fabric-net-server/wiki/trace)文档。
