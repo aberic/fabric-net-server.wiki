@@ -40,6 +40,20 @@ policy: # 以分组形式显示一个扁平化背书策略
 ![chaincode test](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/chaincode_test.png "链码测试")<br><br>
 在接口参数中输入`query,a`查询刚才安装并实例化的链码中a的参数是否正确，单击提交，最终执行结果如下图所示：<br><br>
 ![chaincode tested](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/chaincode_tested.png "链码测试")<br><br>
-最终在联盟列表及首页可以看到已经成功配置了一个联盟进入FNS后台，如下2图所示：<br><br>
-![league list](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/leagues2.png "联盟列表")<br><br>
-可以看到，最终查询出来a的值与先前实例化时给a赋的值相同。<br><br>
+
+------
+## 实例化链码
+------
+
+实例化链码一般情况下无需用到，即在安装链码的时候勾选同时执行实例化操作并写入初始化参数即可，没有必要先安装后实例化。<br><br>
+但鉴于一些特殊的情况，比如在编写安装内容的时候，暂时无法确定具体的实例化参数，此时，可以选择先行安装链码，待最终确定好计划实例化的参数值后再进入实例化界面进行实例化链码操作，具体如下图所示：<br><br>
+![instantiate](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/chaincode_instantiate.png "实例化链码")<br><br>
+后续测试操作可参考上一步安装链码中最后说明里的进行。<br><br>
+
+------
+## 升级链码
+------
+
+升级链码算是一个比较常用的操作，进入链码列表界面并单击链码列表中指定链码后的升级按钮开始配置节点服务，结果如下图所示：<br><br>
+![upgrade](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/chaincode_upgrade.png "升级链码")<br><br>
+升级需要等待大约两分钟左右，待升级成功后会自动跳转到链码列表中，后续测试操作可参考安装链码中最后说明里的进行。
