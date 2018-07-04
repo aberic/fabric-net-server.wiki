@@ -89,7 +89,7 @@ TLS请根据自身搭建的Fabric网络实际情况来选择是否启用。<br><
 ## 配置链码
 ------
 
-与配置联盟类似，进入通道列表界面并单击录入开始配置节点服务，结果如下图所示：<br><br>
+与配置联盟类似，进入链码列表界面并单击录入开始配置节点服务，结果如下图所示：<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_chaincode.png "配置")<br><br>
 在通道列表中选择一个该链码已经加入的通道，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
 单击提交后即可在通道列表中看到刚才配置的链码，如下图所示。<br><br>
