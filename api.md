@@ -140,4 +140,4 @@
 }
 ```
 <br><br>
-继续阅读[高级使用](https://github.com/aberic/fabric-net-server/wiki/Advanced)文档。
+继续阅读[进阶使用](https://github.com/aberic/fabric-net-server/wiki/Advanced)文档。
