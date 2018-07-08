@@ -12,7 +12,7 @@
 | [v1.0-RC1](https://github.com/aberic/fabric-net-server/tree/1.0-RC1)     | 提供后台视图服务，结构解耦度高，相对灵活，需部署多镜像                                              |
 | [v1.0-RC2](https://github.com/aberic/fabric-net-server/tree/1.0-RC2)     | 新增链码安装、实例化功能，结构增加耦合，部署难度降低                                               |
 | [v1.0-RC3](https://github.com/aberic/fabric-net-server/tree/1.0-RC3)     | 新增链码升级功能；<br>新增简版用户登录管理；<br>更换视图为开源模板，优化界面内说明部分                         |
-| [v1.0-RC4](https://github.com/aberic/fabric-net-server/tree/1.0-RC4)     | 新增链码请求权限控制                         |
+| [v1.0-RC4](https://github.com/aberic/fabric-net-server/tree/1.0-RC4)     | 新增链码请求权限控制；<br>修复升级链码会导致删除链码的bug                         |
 
 <br>
 
