@@ -10,4 +10,4 @@
 此时可以对链码进行测试，测试过程请参考[链码安装](https://github.com/aberic/fabric-net-server/wiki/chaincode#%E5%AE%89%E8%A3%85%E9%93%BE%E7%A0%81)。<br><br>
 有所不同的地方是，当对链码或溯源进行请时，根据当前链码入网准入选项以及当前应用的启用情况进行判断是否需要加入`key`参数以完成整个网络的访问。<br><br>
 
-继续阅读[F.N.S API接口](https://github.com/aberic/fabric-net-server/wiki/api)文档。
+继续阅读[链码](https://github.com/aberic/fabric-net-server/wiki/chaincode)文档。
