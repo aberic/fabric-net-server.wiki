@@ -9,4 +9,5 @@
 - [ ] 节点加入通道
 <br><br>
 
+继续阅读[应用](https://github.com/aberic/fabric-net-server/wiki/App)文档。
 继续阅读[链码](https://github.com/aberic/fabric-net-server/wiki/chaincode)文档。
