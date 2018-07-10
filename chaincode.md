@@ -37,9 +37,9 @@ policy: # 以分组形式显示一个扁平化背书策略
 ![chaincodes](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/chaincode_installed.png "链码列表")<br><br>
 可以看到一个名为`testcc6`的链码已经被成功安装且实例化，接下来可以对该链码进行测试，检查是否安装成功。<br><br>
 选择验证，进入测试界面，如下图所示：<br><br>
-![chaincode test](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/chaincode_test.png "链码测试")<br><br>
+![chaincode test](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/app_chaincode_test.jpg "链码测试")<br><br>
 在接口参数中输入`query,a`查询刚才安装并实例化的链码中a的参数是否正确，单击提交，最终执行结果如下图所示：<br><br>
-![chaincode tested](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/chaincode_tested.png "链码测试")<br><br>
+![chaincode tested](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/app_chaincode_test_result.png "链码测试")<br><br>
 
 ------
 ## 实例化链码
