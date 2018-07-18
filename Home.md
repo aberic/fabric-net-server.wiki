@@ -33,7 +33,6 @@ FNS将使用Docker来实现便捷的部署方式，其功能是根据对Fabric�
 #### 问题反馈
 在使用中有任何问题，欢迎反馈给我，可以用以下联系方式跟我交流
 > * 通过关注微信订阅号`HLFStudy`并回复`fns`即可进入本项目交流群
-> * 通过关注微信订阅号`HLFStudy`并回复`加群`即可进入500人Fabric纯技术交流群
 > * 邮件：aberic@qq.com
 > * 博客：http://www.cnblogs.com/aberic/
 
