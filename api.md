@@ -22,7 +22,8 @@
 请求参数：
 ```json
 {
-   "id": "1",
+   "flag": "9305b6266c57d8cc",
+   "key": "0XVnCLdh",
    "strArray": ["invoke", "a", "b", "1"]
 }
 
@@ -42,7 +43,8 @@
 请求参数：
 ```json
 {
-   "id": "1",
+   "flag": "9305b6266c57d8cc",
+   "key": "0XVnCLdh",
    "strArray": ["query", "a"]
 }
 ```
@@ -66,7 +68,8 @@
 ```json
 {
 	"trace": "66a58b02017952637ce556ed160fd2e21347a12e6043d799e4eaa1e43e681fcb",
-	"id": 1
+   "flag": "9305b6266c57d8cc",
+   "key": "0XVnCLdh"
 }
 ```
 请求结果：
@@ -88,7 +91,8 @@
 ```json
 {
 	"trace": "150fae051b6754b7a977901588c78312a4a9bfc7b650d3abff744c994cab2f9a",
-	"id": 1
+   "flag": "9305b6266c57d8cc",
+   "key": "0XVnCLdh"
 }
 ```
 请求结果：
@@ -110,7 +114,8 @@
 ```json
 {
 	"trace": "29",
-	"id": 1
+   "flag": "9305b6266c57d8cc",
+   "key": "0XVnCLdh"
 }
 ```
 请求结果：
