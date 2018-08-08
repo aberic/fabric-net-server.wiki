@@ -14,6 +14,7 @@
 | [v1.0-RC3](https://github.com/aberic/fabric-net-server/tree/1.0-RC3)     | 新增链码升级功能；<br>新增简版用户登录管理；<br>更换视图为开源模板，优化界面内说明部分                         |
 | [v1.0-RC4](https://github.com/aberic/fabric-net-server/tree/1.0-RC4)     | 新增链码请求权限控制；<br>修复升级链码会导致删除链码的bug                         |
 | [v1.0-RC5](https://github.com/aberic/fabric-net-server/tree/1.0-RC5)     | 新增联盟版本管理，临时兼容1.2请求访问；<br>修复链码接口中获取组织对象错误bug；<br>修复区块高度小于10导致为负的bug；<br>修复请求数据字段不对应bug |
+| [v1.0-RC6](https://github.com/aberic/fabric-net-server/tree/1.0-RC6) | 组织配置上传简化，精准定位；<br>新增自定义CA管理；<br>修复接口外部无法调用的bug；<br>移除非必须参数如组织名称等；<br>通道支持同步区块消息及回调；<br>链码支持事件管理及回调；<br>首页交易记录更替为全局区块记录；<br>首页模块新增CA及应用；<br>修订部分文字描述。 |
 
 <br>
 
