@@ -39,7 +39,7 @@ league、org、orderer、peer、channel及chaincode中后台创建所需的字�
 
 与配置联盟类似，进入组织列表界面并单击录入开始录入组织，结果如下图所示：<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_org.png "配置")<br><br>
-在联盟列表中选择一个该组织已经加入的联盟，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
+在联盟列表中选择一个该组织已经加入的联盟，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E5%AF%B9%E8%B1%A1%E5%AD%97%E6%AE%B5%E9%83%A8%E5%88%86%E9%87%8A%E4%B9%89)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
 TLS请根据自身搭建的Fabric网络实际情况来选择是否启用。<br><br>
 单击提交后即可在组织列表中看到刚才新建的组织，且首页模块图中也会显示出对应的组织数量。<br><br>
 
@@ -49,7 +49,7 @@ TLS请根据自身搭建的Fabric网络实际情况来选择是否启用。<br><
 
 与配置联盟类似，进入排序服务列表界面并单击录入开始录入排序服务，结果如下图所示：<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_orderer.png "配置")<br><br>
-在联盟列表中选择一个该排序服务已经加入的组织，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
+在联盟列表中选择一个该排序服务已经加入的组织，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E5%AF%B9%E8%B1%A1%E5%AD%97%E6%AE%B5%E9%83%A8%E5%88%86%E9%87%8A%E4%B9%89)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
 单击提交后即可在排序服务列表中看到刚才配置的排序服务，如下图所示。且首页模块图中也会显示出对应的排序服务数量。<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/orderers.png "配置")<br><br>
 
@@ -59,7 +59,7 @@ TLS请根据自身搭建的Fabric网络实际情况来选择是否启用。<br><
 
 与配置联盟类似，进入节点服务列表界面并单击录入开始录入节点服务，结果如下图所示：<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_peer.png "配置")<br><br>
-在联盟列表中选择一个该节点已经加入的组织，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
+在联盟列表中选择一个该节点已经加入的组织，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E5%AF%B9%E8%B1%A1%E5%AD%97%E6%AE%B5%E9%83%A8%E5%88%86%E9%87%8A%E4%B9%89)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
 单击提交后即可在节点列表中看到刚才配置的节点，如下图所示。且首页模块图中也会显示出对应的节点数量。<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/peers.png "配置")<br><br>
 
@@ -69,7 +69,7 @@ TLS请根据自身搭建的Fabric网络实际情况来选择是否启用。<br><
 
 与配置联盟类似，进入CA列表界面并单击录入开始录入CA，结果如下图所示：<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_ca.png "配置")<br><br>
-在联盟列表中选择一个该CA已经加入的组织，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
+在联盟列表中选择一个该CA已经加入的组织，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E5%AF%B9%E8%B1%A1%E5%AD%97%E6%AE%B5%E9%83%A8%E5%88%86%E9%87%8A%E4%B9%89)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
 单击提交后即可在CA列表中看到刚才配置的CA，如下图所示。且首页模块图中也会显示出对应的CA数量。<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/cas.png "配置")<br><br>
 
@@ -79,7 +79,7 @@ TLS请根据自身搭建的Fabric网络实际情况来选择是否启用。<br><
 
 与配置联盟类似，进入通道列表界面并单击录入开始配置节点服务，结果如下图所示：<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_channel.png "配置")<br><br>
-在联盟列表中选择一个该通道已经加入的节点，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
+在联盟列表中选择一个该通道已经加入的节点，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E5%AF%B9%E8%B1%A1%E5%AD%97%E6%AE%B5%E9%83%A8%E5%88%86%E9%87%8A%E4%B9%89)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
 选择是否启用区块同步监听，如果启用，则必须写入回调URL方能生效。<br><br>
 单击提交后即可在通道列表中看到刚才配置的通道，如下图所示。且首页模块图中也会显示出对应的节点数量。<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/channels.png "配置")<br><br>
@@ -90,7 +90,7 @@ TLS请根据自身搭建的Fabric网络实际情况来选择是否启用。<br><
 
 与配置联盟类似，进入链码列表界面并单击录入开始录入链码服务，结果如下图所示：<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/input_chaincode.png "配置")<br><br>
-在通道列表中选择一个该链码已经加入的通道，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/FabricNet)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
+在通道列表中选择一个该链码已经加入的通道，并根据[HyperLedger Fabric网络交互](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E5%AF%B9%E8%B1%A1%E5%AD%97%E6%AE%B5%E9%83%A8%E5%88%86%E9%87%8A%E4%B9%89)中的`对象新建字段部分释义`配置填写对应的值到待提交表单中。<br><br>
 选择是否启用链码事件监听，如果启用，则必须写入回调URL方能生效。同时写入链码监听事件的名称，并以半角逗号分隔，如“event1,event2”。<br><br>
 单击提交后即可在通道列表中看到刚才配置的链码，如下图所示。<br><br>
 ![config](https://raw.githubusercontent.com/aberic/fabric-net-server/master/img/chaincodes.png "配置")<br><br>
