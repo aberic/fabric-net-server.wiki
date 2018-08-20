@@ -15,6 +15,7 @@ FNS将使用Docker来实现便捷的部署方式，其功能是根据对Fabric�
     *  [配置组织](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E9%85%8D%E7%BD%AE%E7%BB%84%E7%BB%87)
     *  [配置排序服务](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E9%85%8D%E7%BD%AE%E6%8E%92%E5%BA%8F%E6%9C%8D%E5%8A%A1)
     *  [配置节点服务](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E9%85%8D%E7%BD%AE%E8%8A%82%E7%82%B9%E6%9C%8D%E5%8A%A1)
+    *  [配置CA](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E9%85%8D%E7%BD%AEca)
     *  [配置通道](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E9%85%8D%E7%BD%AE%E9%80%9A%E9%81%93)
     *  [配置链码](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E9%85%8D%E7%BD%AE%E9%93%BE%E7%A0%81)
     *  [配置对应链码访问的应用](https://github.com/aberic/fabric-net-server/wiki/HyperLedger-Fabric%E7%BD%91%E7%BB%9C%E4%BA%A4%E4%BA%92#%E9%85%8D%E7%BD%AE%E5%AF%B9%E5%BA%94%E9%93%BE%E7%A0%81%E8%AE%BF%E9%97%AE%E7%9A%84%E5%BA%94%E7%94%A8)
